@@ -1,0 +1,101 @@
+=== Log de Aplicación Web - v2.3.1 ===
+[2025-11-01 07:00:00] [INFO] Aplicación iniciada en puerto 8080
+[2025-11-01 07:00:01] [INFO] Conexión a base de datos establecida
+[2025-11-01 07:05:12] [WARNING] Consulta lenta detectada: SELECT * FROM usuarios (2.3s)
+[2025-11-01 07:10:33] [ERROR] Timeout en conexión a API externa: /api/weather
+[2025-11-01 07:15:44] [INFO] Sincronización completada: 150 registros procesados
+[2025-11-01 07:20:55] [WARNING] Espacio en disco bajo: /var/log (85%)
+[2025-11-01 07:25:06] [ERROR] Excepción en procesamiento de pago: monto inválido
+[2025-11-01 07:30:17] [INFO] Backup automático completado exitosamente
+[2025-11-01 07:35:28] [INFO] Nuevo usuario registrado: usr_2847
+[2025-11-01 07:40:39] [WARNING] Memoria en uso alto: 82% del total
+[2025-11-01 07:45:50] [INFO] Cache de sesiones limpiada: 45 sesiones expiradas
+[2025-11-01 07:51:01] [ERROR] Fallo al enviar correo de notificación: buzón lleno
+[2025-11-01 07:56:12] [INFO] Consulta a API de clima exitosa
+[2025-11-01 08:01:23] [WARNING] Tiempo de respuesta elevado en endpoint /api/products (3.1s)
+[2025-11-01 08:06:34] [INFO] 23 usuarios conectados simultáneamente
+[2025-11-01 08:11:45] [ERROR] Error al generar PDF del reporte: plantilla no encontrada
+[2025-11-01 08:16:56] [INFO] Transacción completada: pedido #4521
+[2025-11-01 08:22:07] [INFO] Archivo subido por usuario usr_1023: informe_q3.pdf
+[2025-11-01 08:27:18] [WARNING] Cookie de sesión sin HTTPS detectada
+[2025-11-01 08:32:29] [INFO] Página de productos cargada en 0.8s
+[2025-11-01 08:37:40] [ERROR] Intento de acceso no autorizado a /admin/settings
+[2025-11-01 08:42:51] [INFO] Sistema de logging reiniciado correctamente
+[2025-11-01 08:48:02] [WARNING] Rate limiting activado para IP 203.0.113.50
+[2025-11-01 08:53:13] [INFO] Nuevo producto agregado al catálogo: SKU-8847
+[2025-11-01 08:58:24] [ERROR] Error en conexión SSL: certificado expirado en api.terceros.com
+[2025-11-01 09:03:35] [INFO] 12 pedidos procesados en la última hora
+[2025-11-01 09:08:46] [WARNING] Base de datos respondiendo con latencia alta (850ms)
+[2025-11-01 09:13:57] [INFO] Usuario usr_2847 actualizó su perfil
+[2025-11-01 09:19:08] [ERROR] Excepción no controlada en módulo de facturación
+[2025-11-01 09:24:19] [INFO] Cache de productos actualizada: 342 items
+[2025-11-01 09:29:30] [WARNING] Conexiones a BD cercanas al límite: 48/50
+[2025-11-01 09:34:41] [INFO] Reporte diario generado: reporte_2025_11_01.pdf
+[2025-11-01 09:39:52] [ERROR] Error al procesar devolución: stock insuficiente
+[2025-11-01 09:45:03] [INFO] Tarea programada ejecutada: limpieza de tmp
+[2025-11-01 09:50:14] [WARNING] Uso de CPU elevado: 92% en worker-2
+[2025-11-01 09:55:25] [INFO] Nuevo comentario en producto SKU-2201
+[2025-11-01 10:00:36] [ERROR] Timeout excedido en consulta compleja: >30s
+[2025-11-01 10:05:47] [INFO] Login exitoso para usr_1023 desde 192.168.1.50
+[2025-11-01 10:10:58] [WARNING] Dominio referenciado no configurado: tienda-demo.com
+[2025-11-01 10:16:09] [INFO] Cupón CUMPLEANOS25 aplicado al pedido #4530
+[2025-11-01 10:21:20] [ERROR] Fallo en servicio de traducción: idioma no soportado
+[2025-11-01 10:26:31] [INFO] Sistema operativo actualizado: kernel 5.15.0-88
+[2025-11-01 10:31:42] [WARNING] Archivo de configuración modificado sin reinicio
+[2025-11-01 10:36:53] [INFO] Notificación enviada al administrador: stock bajo
+[2025-11-01 10:42:04] [ERROR] Error de parsing en JSON recibido de webhook
+[2025-11-01 10:47:15] [INFO] Tabla de usuarios optimizada: 0.3s
+[2025-11-01 10:52:26] [WARNING] CORS configurado para permitir todos los orígenes
+[2025-11-01 10:57:37] [INFO] Sesión de usr_2847 expirada por inactividad
+[2025-11-01 11:02:48] [ERROR] Error al conectar con servicio de pagos: conexión rechazada
+[2025-11-01 11:07:59] [INFO] Intento de login registrado para usuario admin
+[2025-11-01 11:13:10] [WARNING] Log rotation ejecutado pero archivo anterior no comprimido
+[2025-11-01 11:18:21] [INFO] Factura #INV-2025-441 generada exitosamente
+[2025-11-01 11:23:32] [ERROR] Excepción al serializar respuesta: campo nulo inesperado
+[2025-11-01 11:28:43] [INFO] Sistema de monitoreo activo: uptime 14d 6h
+[2025-11-01 11:33:54] [WARNING] Intento de inyección SQL detectado en parámetro 'q'
+[2025-11-01 11:39:05] [INFO] Imagen optimizada: banner_navidad.jpg (1.2MB -> 340KB)
+[2025-11-01 11:44:16] [ERROR] Servicio de notificaciones Push caído: reintentando...
+[2025-11-01 11:49:27] [INFO] Nuevo subscriber al newsletter: user@example.com
+[2025-11-01 11:54:38] [WARNING] Pool de conexiones agotado: todas las conexiones en uso
+[2025-11-01 11:59:49] [INFO] Archivo de configuración recargado correctamente
+[2025-11-01 12:05:00] [ERROR] Error al generar sitemap: recursión infinita detectada
+[2025-11-01 12:10:11] [INFO] Pedido #4535 marcado como enviado
+[2025-11-01 12:15:22] [WARNING] Clave de API expirada en configuración de email
+[2025-11-01 12:20:33] [INFO] Backup incremental completado: 245MB
+[2025-11-01 12:25:44] [ERROR] Timeout en webhook de confirmación de pago
+[2025-11-01 12:30:55] [INFO] Cache de búsqueda invalidada por actualización de catálogo
+[2025-11-01 12:36:06] [WARNING] Certificado SSL renovado pero no aplicado aún
+[2025-11-01 12:41:17] [INFO] Widget de carrito actualizado: 3 items
+[2025-11-01 12:46:28] [ERROR] Error al procesar imagen: formato no soportado WEBP
+[2025-11-01 12:51:39] [INFO] Cron job de limpieza ejecutado: 12 archivos temporales eliminados
+[2025-11-01 12:56:50] [WARNING] Tabla de logs creciendo demasiado rápido
+[2025-11-01 13:02:01] [INFO] Nueva versión detectada: v2.3.2 disponible
+[2025-11-01 13:07:12] [ERROR] Error de autenticación con servicio externo: token inválido
+[2025-11-01 13:12:23] [INFO] Carrito de usuario usr_1023 vaciado por expiración
+[2025-11-01 13:17:34] [WARNING] Reintentos excesivos al servicio de correo (5/5)
+[2025-11-01 13:22:45] [INFO] Endpoint /api/health respondiendo correctamente
+[2025-11-01 13:27:56] [ERROR] Error al registrar evento de analytics:buffer lleno
+[2025-11-01 13:33:07] [INFO] Tabla de inventario sincronizada con sistema externo
+[2025-11-01 13:38:18] [WARNING] Hilo de procesamiento stuck: worker-3 sin respuesta
+[2025-11-01 13:43:29] [INFO] Usuario usr_2847 cerró sesión correctamente
+[2025-11-01 13:48:40] [ERROR] Fallo al leer archivo de plantillas: permiso denegado
+[2025-11-01 13:53:51] [INFO] Índice de búsqueda reconstruido en 4.2s
+[2025-11-01 13:59:02] [WARNING] Variable de entorno DATABASE_URL no definida, usando fallback
+[2025-11-01 14:04:13] [INFO] Respuesta de healthcheck generada: todos los servicios OK
+[2025-11-01 14:09:24] [ERROR] Error al ejecutar migración: columna duplicada
+[2025-11-01 14:14:35] [INFO] Notificación push enviada a 234 dispositivos
+[2025-11-01 14:19:46] [WARNING] Solicitud HTTP recibida sin headers de autenticación
+[2025-11-01 14:24:57] [INFO] Comparador de precios actualizado: 89 productos revisados
+[2025-11-01 14:30:08] [ERROR] Error al connectar con Redis: ECONNREFUSED 127.0.0.1:6379
+[2025-11-01 14:35:19] [INFO] Gestión de sesiones: 34 sesiones activas
+[2025-11-01 14:40:30] [WARNING] Umbrales de memoria configurados por debajo del mínimo
+[2025-11-01 14:45:41] [INFO] Compressed response enviado: 45KB (original: 180KB)
+[2025-11-01 14:50:52] [ERROR] Error al reservar stock: producto agotado en almacen central
+[2025-11-01 14:56:03] [INFO] Health check programado ejecutado: todo correcto
+[2025-11-01 15:01:14] [WARNING] Tiempo de espera excedido para respuesta de CDN
+[2025-11-01 15:06:25] [INFO] Nuevo token de API generado para integración externa
+[2025-11-01 15:11:36] [ERROR] Fallo en circuit breaker: API de recomendaciones caída
+[2025-11-01 15:16:47] [INFO] Cola de mensajes procesada: 67 mensajes pendientes
+[2025-11-01 15:21:58] [WARNING] Disco /dev/sda1 al 90% de capacidad
+[2025-11-01 15:27:09] [INFO] Revisión de inventario completada: 0 discrepancias

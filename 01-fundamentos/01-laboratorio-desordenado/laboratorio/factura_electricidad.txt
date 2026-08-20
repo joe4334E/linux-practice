@@ -1,0 +1,9 @@
+Factura de Electricidad - Laboratorio
+Mes: Febrero 2026
+Consumo: 1,250 kWh
+Tarifa: $3.50 por kWh
+Subtotal: $4,375.00
+Impuesto (16%): $700.00
+Total a pagar: $5,075.00
+Fecha límite de pago: 15 de marzo de 2026
+Número de cliente: LAB-2026-0042

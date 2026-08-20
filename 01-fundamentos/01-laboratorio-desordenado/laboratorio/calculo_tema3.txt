@@ -1,0 +1,6 @@
+Cálculo III - Tema 3: Integrales Múltiples
+Las integrales dobles permiten calcular volúmenes bajo superficies en el espacio tridimensional.
+Fórmula general: ∬_R f(x,y) dA = ∫∫ f(x,y) dx dy
+Ejemplo práctico: Calcular el volumen del cilindro x²+y²≤1, 0≤z≤2-x²-y²
+Resultado: V = π
+Las integrales triples extienden este concepto al cálculo de masas y centros de masa.

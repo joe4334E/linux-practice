@@ -1,0 +1,9 @@
+Informe de Práctica - Laboratorio de Redes
+Objetivo: Configurar una red local utilizando cableado UTP Cat6
+Materiales: 3 switches, 1 router, cables UTP, crimpadora
+Procedimiento:
+1. Medir y cortar cables a 3 metros
+2. Colocar conectores RJ-45 en ambos extremos
+3. Conectar los cables a los switches
+4. Configurar el router con DHCP
+Resultados: Red funcional con 15 estaciones conectadas

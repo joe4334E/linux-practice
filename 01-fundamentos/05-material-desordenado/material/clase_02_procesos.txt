@@ -1,0 +1,5 @@
+Contenido de la clase 2: Procesos y hilos
+- Definición de proceso vs programa
+- Estados de un proceso: nuevo, listo, ejecutando, esperando, terminado
+- Tabla de procesos (PCB)
+- Hilos: qué son y cómo se relacionan con los procesos

@@ -1,0 +1,6 @@
+密码.txt - Archivo de contraseñas
+NO COMPARTIR ESTE ARCHIVO
+Servidor SSH: puerto 22, usuario admin
+Base de datos: puerto 5432
+WiFi laboratorio: red UNAM-LAB, contraseña: Lab2026!
+Correo institucional: mi usuario + matrícula

@@ -1,0 +1,8 @@
+Manual del Usuario - Equipos del Laboratorio
+Versión: 2.1 - Marzo 2026
+1. Encender: Presionar el botón frontal del equipo
+2. Login: Usar credenciales de la universidad (matrícula + contraseña)
+3. Guardar archivos: Siempre en la carpeta personal (~/)
+4. Cerrar sesión: Menú → Cerrar sesión (nunca apagar sin cerrar)
+5. Problemas: Contactar a soporte técnico al ext. 4521
+6. Prohibido: Instalar software, conectar dispositivos USB personales, modificar configuraciones del sistema

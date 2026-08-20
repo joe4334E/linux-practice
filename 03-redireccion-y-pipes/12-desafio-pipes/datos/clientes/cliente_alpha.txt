@@ -1,0 +1,9 @@
+Cliente: ALPHA
+====================
+ID: CL-9493
+Contacto: contacto_alpha@ejemplo.com
+Telefono: 5553716978
+Direccion: Calle Principal #72, Colonia Centro
+Estado: Activo
+Saldo: $10142.00
+Notas: Cliente frecuente, preferencia por productos tecnologicos

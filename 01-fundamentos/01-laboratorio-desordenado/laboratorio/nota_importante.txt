@@ -1,0 +1,6 @@
+NOTA IMPORTANTE - Plazo de entrega
+El proyecto final de la materia "Sistemas Operativos" debe entregarse antes del viernes 28 de marzo de 2026 a las 23:59.
+Formato de entrega: Carpeta comprimida en formato ZIP enviada al correo del profesor.
+El archivo debe incluir: código fuente, documentación y evidencia de ejecución.
+No se aceptarán entregas tardías bajo ninguna circunstancia.
+Contacto: prof.garcia@universidad.edu

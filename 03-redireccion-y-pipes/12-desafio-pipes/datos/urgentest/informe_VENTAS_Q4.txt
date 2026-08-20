@@ -1,0 +1,21 @@
+Informe de Ventas - Trimestre Q4 2025
+=====================================
+Periodo: Octubre - Diciembre 2025
+Total de ventas: 1,125,000.00 USD
+Unidades vendidas: 4,520
+Promedio por venta: 248.90 USD
+
+Desglose mensual:
+- Octubre: 315,000.00 USD (1,280 unidades)
+- Noviembre: 425,000.00 USD (1,750 unidades) - Black Friday
+- Diciembre: 385,000.00 USD (1,490 unidades)
+
+Productos top:
+1. Laptop Pro 15 - 38% de las ventas
+2. Tablet 10 pulgadas - 18% de las ventas
+3. Monitor 24 pulgadas - 16% de las ventas
+
+Observaciones:
+- Black Friday genero un pico historico
+- Las laptops siguieron liderando
+- Se detectaron 12 reclamos por envios tardios

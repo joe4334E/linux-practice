@@ -1,0 +1,5 @@
+Preguntas del parcial anterior (2024):
+1. Explique la diferencia entre proceso e hilo. (10 pts)
+2. Describa los estados de un proceso con un diagrama. (15 pts)
+3. ¿Qué es la memoria virtual? Dé un ejemplo de su uso. (10 pts)
+4. Explique el algoritmo de planificación Round Robin. (15 pts)

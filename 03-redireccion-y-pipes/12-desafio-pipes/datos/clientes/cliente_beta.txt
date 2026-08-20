@@ -1,0 +1,9 @@
+Cliente: BETA
+====================
+ID: CL-5638
+Contacto: contacto_beta@ejemplo.com
+Telefono: 5557291239
+Direccion: Calle Principal #75, Colonia Centro
+Estado: Activo
+Saldo: $8164.00
+Notas: Cliente frecuente, preferencia por productos tecnologicos

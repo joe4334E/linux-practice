@@ -1,0 +1,21 @@
+Informe de Ventas - Trimestre Q3 2025
+=====================================
+Periodo: Julio - Septiembre 2025
+Total de ventas: 847,500.00 USD
+Unidades vendidas: 3,215
+Promedio por venta: 263.60 USD
+
+Desglose mensual:
+- Julio: 275,000.00 USD (1,050 unidades)
+- Agosto: 298,500.00 USD (1,125 unidades)
+- Septiembre: 274,000.00 USD (1,040 unidades)
+
+Productos top:
+1. Laptop Pro 15 - 45% de las ventas
+2. Monitor 24 pulgadas - 22% de las ventas
+3. Teclado Mecanico - 15% de las ventas
+
+Observaciones:
+- Crecimiento del 12% respecto al trimestre anterior
+- El canal online represento el 68% de las ventas
+- Zona con mayor ventas: Ciudad de Mexico (32%)

@@ -1,0 +1,6 @@
+Ejercicio SQL - Base de Datos Universitaria
+Crear las siguientes consultas sobre la tabla "estudiantes":
+1. Seleccionar todos los estudiantes con promedio mayor a 8.5
+2. Contar cuántos estudiantes hay por carrera
+3. Actualizar la carrera del estudiante con ID=15 a "Ingeniería en Sistemas"
+Respuesta esperada: Escribir las sentencias SQL correctas para cada pregunta.

@@ -1,0 +1,5 @@
+Contenido de la clase 4: Interrupciones
+- ¿Qué es una interrupción?
+- Tipos: de hardware y de software
+- Manejadores de interrupciones
+- Interrupciones enmascarables vs no enmascarables

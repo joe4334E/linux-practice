@@ -1,0 +1,21 @@
+Manual de Usuario - Sistema de Inventario
+==========================================
+
+1. INICIO DE SESION
+   - Abra el navegador y vaya a http://localhost:8080
+   - Ingrese sus credenciales
+   - Haga clic en "Iniciar Sesion"
+
+2. GESTION DE PRODUCTOS
+   - Para agregar un producto: Click en "Nuevo Producto"
+   - Para editar: Seleccione el producto y click en "Editar"
+   - Para eliminar: Seleccione y confirme la eliminacion
+
+3. CONSULTAS
+   - Use la barra de busqueda para encontrar productos
+   - Filtre por categoria, precio o estado
+
+4. REPORTES
+   - Vaya a la seccion de Reportes
+   - Seleccione el tipo de reporte y rango de fechas
+   - Exporte a PDF o CSV

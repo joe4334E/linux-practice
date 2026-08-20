@@ -1,0 +1,4 @@
+=== Log de errores ===
+[2025-01-05 14:30] ERROR: Conexión a BD timeout
+[2025-02-10 09:15] WARNING: Memoria al 85%
+[2025-03-01 11:00] ERROR: Archivo no encontrado: config_old.yml

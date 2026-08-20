@@ -1,0 +1,6 @@
+BORRADOR - programa 2025:
+Unidad 1: Introducción a sistemas operativos
+Unidad 2: Procesos y planificación
+Unidad 3: Gestión de memoria
+Unidad 4: Sistemas de archivos
+PENDIENTE: confirmar fechas de parciales

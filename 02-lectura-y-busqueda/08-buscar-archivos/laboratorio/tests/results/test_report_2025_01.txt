@@ -1,0 +1,5 @@
+Reporte de tests - Enero 2025
+Tests ejecutados: 45
+Tests aprobados: 43
+Tests fallidos: 2
+Cobertura: 78%

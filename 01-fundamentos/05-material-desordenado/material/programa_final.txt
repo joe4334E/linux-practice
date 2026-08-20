@@ -1,0 +1,6 @@
+Programa definitivo del curso 2025:
+Unidad 1: Introducción a sistemas operativos (semanas 1-3)
+Unidad 2: Procesos y planificación (semanas 4-7)
+Unidad 3: Gestión de memoria (semanas 8-10)
+Unidad 4: Sistemas de archivos (semanas 11-13)
+Parcial 1: semana 8 | Parcial 2: semana 14 | Final: semana 15

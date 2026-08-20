@@ -1,0 +1,7 @@
+Dirección IP del servidor del laboratorio
+Servidor principal: 192.168.1.10
+Servidor de respaldo: 192.168.1.11
+Impresora de red: 192.168.1.50
+Puerto SSH: 22
+Puerto HTTP: 80
+Puerto HTTPS: 443

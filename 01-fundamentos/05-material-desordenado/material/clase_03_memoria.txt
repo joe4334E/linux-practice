@@ -1,0 +1,5 @@
+Contenido de la clase 3: Gestión de memoria
+- Memoria principal vs secundaria
+- Partición de memoria y fragmentación
+- Memoria virtual y paginación
+- Algoritmos de reemplazo de páginas

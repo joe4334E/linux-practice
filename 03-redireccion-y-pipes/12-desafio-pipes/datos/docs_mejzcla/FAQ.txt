@@ -1,0 +1,17 @@
+Preguntas Frecuentes (FAQ)
+===========================
+
+P: Olvide mi contrasena, que hago?
+R: Contacte al administrador del sistema para restablecerla.
+
+P: La aplicacion no inicia, que puedo hacer?
+R: Verifique que Python 3.8+ este instalado. Ejecute: python3 --version
+
+P: Como actualizo el inventario?
+R: Vaya a Gestion > Productos > Importar CSV
+
+P: Puedo usar la aplicacion en movil?
+R: Si, la interfaz es responsive y funciona en navegadores moviles.
+
+P: Donde se guardan los datos?
+R: En la base de datos SQLite en la carpeta del proyecto.

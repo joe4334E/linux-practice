@@ -1,0 +1,17 @@
+FACTURA #001
+============
+Fecha: 01/11/2025
+Cliente: Empresa ABC S.A. de C.V.
+RFC: XAXX010101000
+
+Detalle:
+1. Laptop Pro 15"    x2  $2,400.00
+2. Mouse inalambrico x5  $75.00
+3. Cable HDMI 2m     x5  $40.00
+                              --------
+Subtotal:                    $2,515.00
+IVA (16%):                   $402.40
+Total:                       $2,917.40
+
+Metodo de pago: Transferencia bancaria
+Estado: Pagada

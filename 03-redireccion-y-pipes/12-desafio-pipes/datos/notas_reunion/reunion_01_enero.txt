@@ -1,0 +1,12 @@
+Notas de Reunion - Enero 2025
+=========================================
+Fecha: 01/01/2025
+Participantes: Juan, Maria, Carlos, Ana
+Tema principal: Revision de avances del trimestre
+
+Acuerdos:
+1. Finalizar modulo de reportes antes del 15/01
+2. Actualizar documentacion del API
+3. Programar capacitacion para el equipo nuevo
+
+Proxima reunion: 01/02/2025

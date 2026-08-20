@@ -1,0 +1,15 @@
+Resultados de la Encuesta - Anexo A
+Pregunta 1: ¿Ha utilizado herramientas de IA para tareas académicas?
+Sí: 325 (65%) | No: 175 (35%)
+
+Pregunta 2: ¿Con qué frecuencia utiliza herramientas de IA?
+Diariamente: 80 (16%) | Semanalmente: 120 (24%) | Mensualmente: 95 (19%) | Nunca: 205 (41%)
+
+Pregunta 3: ¿Qué tipo de IA ha utilizado?
+ChatGPT u otros chatbots: 280 (56%) | Traductores con IA: 195 (39%) | Plataformas adaptativas: 110 (22%) | Herramientas de escritura: 150 (30%)
+
+Pregunta 4: ¿Considera que la IA mejora su comprensión de temas difíciles?
+Totalmente de acuerdo: 75 (15%) | De acuerdo: 140 (28%) | Neutral: 115 (23%) | En desacuerdo: 95 (19%) | Totalmente en desacuerdo: 75 (15%)
+
+Pregunta 5: ¿Le preocupa que la IA pueda reemplazar el pensamiento crítico?
+Sí, mucho: 140 (28%) | Sí, un poco: 215 (43%) | No: 145 (29%)

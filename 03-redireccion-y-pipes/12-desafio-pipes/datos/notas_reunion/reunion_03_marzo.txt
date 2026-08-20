@@ -1,0 +1,12 @@
+Notas de Reunion - Marzo 2025
+=========================================
+Fecha: 01/03/2025
+Participantes: Juan, Maria, Carlos, Ana
+Tema principal: Revision de avances del trimestre
+
+Acuerdos:
+1. Finalizar modulo de reportes antes del 15/03
+2. Actualizar documentacion del API
+3. Programar capacitacion para el equipo nuevo
+
+Proxima reunion: 01/04/2025

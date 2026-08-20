@@ -1,0 +1,10 @@
+Conclusiones - Borrador
+5.1 Conclusiones principales
+La investigación demuestra que la integración de herramientas de IA en la educación superior tiene un impacto positivo significativo en el rendimiento académico, especialmente en áreas STEM. Sin embargo, existen preocupaciones legítimas sobre la dependencia tecnológica y la erosión del pensamiento crítico.
+5.2 Recomendaciones
+- Implementar programas de capacitación docente en uso responsable de IA
+- Establecer políticas institucionales claras sobre uso de herramientas de IA
+- Fomentar la alfabetización digital y ética entre los estudiantes
+5.3 Líneas de investigación futura
+- Estudio longitudinal sobre el impacto de la IA en egresados
+- Comparativa internacional de políticas de IA en educación

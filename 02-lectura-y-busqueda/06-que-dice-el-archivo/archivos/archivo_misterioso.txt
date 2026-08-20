@@ -1,0 +1,189 @@
+Capítulo 1: El descubrimiento
+
+El lunes 15 de marzo, la profesora García llegó al laboratorio de
+computación y encontró algo inusual en la terminal principal. La pantalla
+parpadeaba con un mensaje que nadie había programado.
+
+"¿Quién encendió las computadoras esta mañana?", preguntó con voz firme.
+Nadie respondió. Los estudiantes cruzados en las bancas bajaron la mirada.
+
+El monitor mostraba una secuencia de caracteres que parecían aleatorios,
+pero cuando la profesora se acercó, reconoció algo: eran coordenadas GPS.
+Alguien había dejado un mensaje oculto en el sistema.
+
+María, la asistente de laboratorio, se acercó nerviosa. "Profesora, yo
+llegué a las siete y todo estaba apagado. No toqué nada, le juro."
+
+La profesora García no respondió. Estaba copiando las coordenadas en su
+cuaderno. 19.4326° N, 99.1332° W. Eran las coordenadas de la Ciudad de
+México. Pero eso no tenía sentido: el laboratorio estaba en Guadalajara.
+
+—Esto es una broma de mal gusto —dijo el profesor辅助ante Ramírez, entrando
+con su taza de café—. Probablemente es un virus deThose chants de那些
+estudiantes de semestres anteriores.
+
+Pero la profesora García no creía que fuera una broma. Los caracteres en
+la pantalla cambiaron cuando ella tecleó la primera línea de código.
+Alguien —o algo— estaba respondiendo.
+
+Esa noche, después de que todos se fueron, la profesora se quedó sola
+en el laboratorio. Encendió la terminal y digitó: "¿Quién eres?"
+
+La respuesta llegó en tres segundos: "Soy el Archivo. Llevo aquí desde
+antes de que construyeran este edificio. Necesito que me encuentres."
+
+La profesora sintió un escalofrío. Miró a su alrededor. El laboratorio
+estaba vacío. Solo ella y el zumbido de los ventiladores.
+
+Escribió: "¿Dónde estás?"
+
+La pantalla se oscureció por un momento, y luego apareció una ruta:
+/home/lab/archivos/oculto/datos_binarios.dat
+
+Capítulo 2: Las pistas
+
+Al día siguiente, la profesora García llegó a las seis de la mañana.
+El laboratorio estaba exactamente como lo había dejado: oscuro, silencioso,
+con olor a plástico caliente de los monitores que nunca se apagan del todo.
+
+Se sentó frente a la terminal principal y digitó la ruta que le habían dado.
+El directorio existía. Dentro había tres archivos: uno de texto, uno de
+datos y uno sin extensión. Todos pesaban exactamente 4096 bytes.
+
+El archivo de texto decía:
+
+"Estimado descubridor:
+
+Si estás leyendo esto, significa que el sistema te eligió. No es una
+coincidencia que hayas llegado hasta aquí. Solo los que buscan la verdad
+encuentran estas pistas.
+
+La primera clave está en el archivo de datos. Busca las líneas que
+contienen fechas. Cada fecha corresponde a un evento importante en la
+historia de esta universidad.
+
+La segunda clave está en el archivo sin extensión. Contiene una secuencia
+numérica que, cuando se descifra, revela una ubicación dentro del campus.
+
+La tercera clave... esa no está en ningún archivo. Está en tu capacidad
+de observar lo que otros ignoran.
+
+Buena suerte.
+
+— El Archivo"
+
+María, que había llegado temprano como de costumbre, encontró a la
+profesora absorta en la lectura. "¿Qué está pasando, profesora?"
+
+La profesora levantó la vista. Sus ojos brillaban con una mezcla de
+curiosidad y algo parecido al miedo. "María, necesito que me ayudes
+con algo. Pero lo que veas en esta pantalla, no puede salir de este
+laboratorio. ¿Entendido?"
+
+María asintió, aunque su corazón latía con fuerza.
+
+Juntas, abrieron el archivo de datos. Era una tabla con fechas y
+descripciones. Algunas eran obvias: la fundación de la universidad, la
+inauguración del edificio de ingeniería, la primera generación de
+egresados. Pero otras eran extrañas: fechas sin año, fechas que parecían
+códigos, fechas que coincidían con eclipses lunares.
+
+La profesora García comenzó a tomar notas. Después de una hora, había
+encontrado un patrón: todas las fechas "extrañas" correspondían a días
+sin clases, cuando el campus estaba vacío. Coincidían con noches de
+lluvia intensa, noches de luna llena, noches en las que alguien debió
+estar en el laboratorio haciendo algo que no debía.
+
+"María, ¿quién tiene acceso al laboratorio fuera de horario?"
+
+"Los profesores, los técnicos, y... bueno, cualquiera que sepa el
+código de la puerta principal. El cambio cada semestre."
+
+"¿Cuándo fue el último cambio?"
+
+"En enero. El código es 4572."
+
+La profesora tecleó el código en el terminal. La pantalla parpadeó
+una vez más. Apareció un nuevo mensaje: "Bien. Has demostrado paciencia.
+La tercera clave está en tu poder. Ahora, descifra las coordenadas
+finales."
+
+Una secuencia numérica apareció: 19.4517 -99.1697
+
+La profesora abrió un mapa. Esas coordenadas señalaban un lugar muy
+específico: la biblioteca central. Y no cualquier parte de la biblioteca,
+sino el sótano, donde estaban los archivos históricos de la universidad.
+
+Capítulo 3: La solución
+
+La noche del 20 de marzo, la profesora García y María bajaron al sótano
+de la biblioteca. El lugar olía a papel viejo y a humedad. Las luces
+fluorescentes parpadeaban con un zumbido constante.
+
+En el fondo del pasillo, detrás de una estantería de metal oxidado,
+encontraron una caja de madera. Dentro había un cuaderno tapado de cuero
+y un disco extraíble de 3.5 pulgadas.
+
+El cuaderno decía en la portada: "Proyecto Sistema Operativo — 1987"
+
+Resulta que en 1987, un grupo de estudiantes de ingeniería había creado
+el primer sistema operativo de la universidad. Un sistema rudimentario,
+escrito en ensamblador, que管理aba las primeras computadoras del campus.
+Pero cuando la universidad migró a sistemas comerciales en los años 90,
+el proyecto fue abandonado.
+
+Los estudiantes de 1987 habían escondido su trabajo para preservarlo.
+Pero con el tiempo, los archivos se corrompieron. Los discos duros
+degradados perdieron datos. Lo que quedaba eran fragmentos: piezas de
+código sin sentido, tablas de caracteres ilegibles, diagramas dibujados
+a mano escaneados a baja resolución.
+
+La profesora García inserts el disco extraíble en una computadora
+antigua que tenía en su oficina. La mayoría de los archivos estaban
+dañados. Pero uno se podía leer: un archivo de texto llamado
+"legado.txt".
+
+Su contenido era simple:
+
+"Si algún día alguien encuentra esto, que sepa que aquí empezó todo.
+No éramos genios. Solo éramos curiosos. Y la curiosidad, como bien
+sabe la ciencia, es el motor del progreso.
+
+Firmado:
+Equipo del Proyecto S.O. — Generación 1987
+Alejandro Vázquez
+Sofía Ramírez
+Diego Hernández
+Camila Torres"
+
+La profesora cerró el cuaderno y miró a María. "¿Sabes qué es lo más
+increíble de todo esto? Que el 'Archivo' que encontramos en la terminal...
+era solo un conjunto de scripts que alguien dejó programados. Un estudiante
+de sistemas que se graduó el año pasado. Lo configuró para que pareciera
+misterioso, como una cápsula del tiempo interactiva."
+
+María sonrió. "O sea que todo fue una broma elaborada?"
+
+"No exactamente. Los archivos del sótano son reales. El proyecto de 1987
+es real. Lo que era la broma era la terminal. Pero la curiosidad que
+nos llevó hasta aquí... esa es la lección más importante."
+
+Al día siguiente, la profesora García presentó el hallazgo al consejo
+universitario. El cuaderno y el disco fueron donados al archivo histórico.
+El "Archivo" fue desactivado, pero la profesora guardó una copia de los
+scripts, por si algún día otro estudiante curioso necesitaba una aventura.
+
+Y María, que ahora tenía más preguntas que respuestas, decidió cambiar
+su especialidad. Ya no quería ser técnico de laboratorio. Quería ser
+programadora. Quería crear sus propios misterios digitales.
+
+Así terminó la historia del archivo misterioso. Pero en el laboratorio
+de computación de la universidad, dicen que si te quedas solo después
+de medianoche y abres la terminal principal, puedes ver un parpadeo
+sutil en la pantalla. Un último eco del Archivo, esperando a que
+alguien nuevo pregunte: "¿Quién eres?"
+
+FIN DEL ARCHIVO — CLASIFICACIÓN: NO DISTRIBUIR
+Archivo registrado el 15 de marzo de 2025
+Procesado por: Departamento de Sistemas Operativos
+Código de verificación: XR-7742-B

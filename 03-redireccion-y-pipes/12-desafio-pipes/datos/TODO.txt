@@ -1,0 +1,13 @@
+Tareas Pendientes del Proyecto
+===============================
+
+[ ] Implementar autenticacion OAuth2
+[ ] Agregar soporte para multiples idiomas
+[ ] Crear modulo de auditoria
+[ ] Optimizar consultas lentas en reportes
+[ ] Actualizar dependencias de seguridad
+[ ] Agregar tests de integracion
+[ ] Documentar API con Swagger
+[x] Configurar CI/CD con GitHub Actions
+[x] Implementar cache con Redis
+[x] Crear script de migracion de base de datos

@@ -1,0 +1,22 @@
+Changelog - Sistema de Inventario
+==================================
+
+v2.1.0 (2025-11-01)
+- Nuevo modulo de reportes avanzados
+- Optimizacion de consultas a base de datos
+- Correccion de bugs en modulo de pagos
+
+v2.0.0 (2025-09-15)
+- Migracion a Flask 3.0
+- Nuevo diseno de interfaz
+- API REST completa
+
+v1.5.0 (2025-07-01)
+- Modulo de clientes
+- Exportacion a PDF
+- Notificaciones por email
+
+v1.0.0 (2025-03-01)
+- Version inicial del sistema
+- CRUD basico de productos
+- Autenticacion de usuarios

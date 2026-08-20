@@ -1,0 +1,21 @@
+SKU,Producto,Categoria,Precio,Stock,Proveedor,Ubicacion
+LAP001,Laptop Pro 15,Computadoras,1200.00,25,TechSupplier,Almacen A
+MOU001,Mouse Inalambrico,Perifericos,15.00,150,AccesoriosPlus,Almacen B
+TEC001,Teclado Mecanico RGB,Perifericos,45.00,80,AccesoriosPlus,Almacen B
+MON001,Monitor 24 IPS,Pantallas,350.00,18,DisplayTech,Almacen A
+CAB001,Cable HDMI 2m,Cables,8.00,200,CableWorld,Almacen C
+IMP001,Impresora Laser,Impresoras,280.00,12,PrintCo,Almacen A
+USB001,USB 64GB,Almacenamiento,12.00,300,StoragePro,Almacen C
+WBC001,Webcam HD 1080p,Video,65.00,40,VideoTech,Almacen B
+SPL001,Parlantes USB,Audio,55.00,35,AudioMax,Almacen B
+TAB001,Tablet 10 Android,Computadoras,450.00,15,TechSupplier,Almacen A
+FND001,Funda Laptop 15,Accesorios,25.00,60,AccesoriosPlus,Almacen C
+HDD001,Disco Duro 1TB,Almacenamiento,85.00,30,StoragePro,Almacen C
+CAB002,Cable USB-C 1m,Cables,5.00,180,CableWorld,Almacen C
+AUR001,Auriculares Bluetooth,Audio,35.00,45,AudioMax,Almacen B
+CAM001,Camara Seguridad HD,Seguridad,120.00,20,SafeTech,Almacen A
+ROT001,Router WiFi 6,Red,89.00,22,NetGear Plus,Almacen A
+SWI001,Switch 8 puertos,Red,45.00,30,NetGear Plus,Almacen A
+UPS001,UPS 600VA,Energia,95.00,10,PowerTech,Almacen A
+SCR001,Screen Protector 15,Accesorios,8.00,120,AccesoriosPlus,Almacen C
+MOU002,Mouse Gamer RGB,Perifericos,35.00,40,GamerZone,Almacen B

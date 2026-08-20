@@ -1,0 +1,5 @@
+Contenido de la clase 5: Sistemas de archivos
+- Concepto de sistema de archivos
+- Árboles de directorios
+- Tipos de archivos: regulares, directorios, enlaces
+- Sistemas de archivos populares: ext4, NTFS, FAT32

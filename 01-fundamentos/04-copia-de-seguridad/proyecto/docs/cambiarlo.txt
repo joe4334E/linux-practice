@@ -1,0 +1,4 @@
+Notas de cambios pendientes:
+- Cambiar el puerto a 3000
+- Agregar validación de datos en utils.py
+- Revisar conexión a base de datos

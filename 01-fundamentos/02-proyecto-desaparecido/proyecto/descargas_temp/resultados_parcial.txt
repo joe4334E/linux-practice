@@ -1,0 +1,9 @@
+Resultados Parciales - Encuesta a Estudiantes
+Muestra: 500 estudiantes de 5 universidades
+Tasa de respuesta: 72%
+Hallazgos preliminares:
+- 65% ha utilizado alguna herramienta de IA para tareas académicas
+- 43% considera que la IA mejora su comprensión de temas difíciles
+- 28%担心 que la IA pueda reemplazar el pensamiento crítico
+- 82% estaría dispuesto a usar IA como tutor personalizado
+Próximos pasos: Análisis cualitativo de entrevistas en profundidad.

@@ -1,0 +1,4 @@
+Receta del Lab - "Sopa de Errores del Compilador"
+Ingredientes: 1 taza de bugs, 2 cucharadas de syntax errors, 3 litros de café frío, 1 pizca de desesperación.
+Preparación: Mezclar todos los ingredientes en la pantalla del monitor. Dejar reposar hasta que el código compile. Sirve frío o caliente según el plazo de entrega.
+Nota: Esta receta fue encontrada pegada en el teclado del equipo 7.

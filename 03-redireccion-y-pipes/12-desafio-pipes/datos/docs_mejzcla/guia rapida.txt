@@ -1,0 +1,13 @@
+Guia Rapida - Primeros Pasos
+=============================
+
+1. Abrir terminal
+2. Navegar a la carpeta del proyecto
+3. Ejecutar: python3 main.py
+4. Abrir navegador en http://localhost:8080
+5. Login con: admin / admin123
+
+Atajos importantes:
+- Ctrl+C: Detener servidor
+- Ctrl+R: Recargar pagina
+- F12: Herramientas de desarrollo

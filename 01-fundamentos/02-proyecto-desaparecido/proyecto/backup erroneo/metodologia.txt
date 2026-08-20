@@ -1,0 +1,13 @@
+Metodología - Capítulo 3
+3.1 Enfoque de investigación
+Se adopta un enfoque mixto (cuantitativo-cualitativo) para comprender tanto la magnitud del impacto de la IA como las percepciones subjetivas de los actores involucrados.
+3.2 Diseño metodológico
+- Fase 1: Encuesta estructurada a 500 estudiantes
+- Fase 2: Entrevistas en profundidad a 30 estudiantes y 15 docentes
+- Fase 3: Análisis de rendimiento académico (antes/después de implementar IA)
+3.3 Instrumentos
+- Cuestionario Likert de 5 puntos (25 ítems)
+- Guía de entrevista semiestructurada
+- Protocolo de observación de aula
+3.4 Consideraciones éticas
+El estudio fue aprobado por el comité de ética de la universidad. Todos los participantes firmaron consentimiento informado.

@@ -1,0 +1,7 @@
+Cronograma de la Semana - Laboratorio
+Lunes: 8:00-10:00 Clase de Programación, 10:00-12:00 Lab de Redes
+Martes: 8:00-10:00 Clase de Estadística, 10:00-12:00 Lab de Bases de Datos
+Miércoles: 8:00-10:00 Clase de Sistemas Operativos, 10:00-12:00 Lab de Linux
+Jueves: 8:00-10:00 Clase de Matemáticas, 10:00-12:00 Lab de Programación
+Viernes: 8:00-10:00 Clase de Ética, 10:00-12:00 Estudio Independiente
+Sábado: Cerrado

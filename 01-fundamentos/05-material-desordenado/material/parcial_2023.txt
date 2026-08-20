@@ -1,0 +1,5 @@
+Preguntas del parcial anterior (2023) - VIEJO:
+1. ¿Qué es un sistema operativo? (5 pts)
+2. Defina proceso, hilo y programa. (10 pts)
+3. Describa la gestión de memoria. (10 pts)
+NOTA: Este parcial ya no aplica, usar el de 2024.

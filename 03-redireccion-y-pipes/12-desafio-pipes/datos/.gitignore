@@ -1,0 +1,25 @@
+# Archivos generados
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.db
+*.sqlite
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencias
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp

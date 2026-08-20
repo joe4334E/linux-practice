@@ -1,0 +1,24 @@
+Politica de Privacidad
+======================
+
+1. Recopilacion de datos:
+   - Nombre, email y telefono de contacto
+   - Informacion de facturacion
+   - Datos de navegacion en la plataforma
+
+2. Uso de datos:
+   - Procesamiento de pedidos
+   - Mejora del servicio
+   - Comunicaciones comerciales (con consentimiento)
+
+3. Proteccion de datos:
+   - Encriptacion SSL/TLS
+   - Acceso restringido
+   - Copias de seguridad diarias
+
+4. Derechos del usuario:
+   - Acceso a sus datos
+   - Rectificacion
+   - Eliminacion
+
+Contacto: privacidad@empresa.com

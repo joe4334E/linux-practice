@@ -1,0 +1,5 @@
+Repaso para el segundo parcial:
+- Procesos: estados, PCB, planificación
+- Memoria: virtual, paginación, segmentación
+- Sistemas de archivos: estructuras, permisos
+- Practicar con ejercicios resueltos

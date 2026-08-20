@@ -1,0 +1,9 @@
+Cliente: GAMMA
+====================
+ID: CL-8026
+Contacto: contacto_gamma@ejemplo.com
+Telefono: 5554018044
+Direccion: Calle Principal #62, Colonia Centro
+Estado: Activo
+Saldo: $13870.00
+Notas: Cliente frecuente, preferencia por productos tecnologicos

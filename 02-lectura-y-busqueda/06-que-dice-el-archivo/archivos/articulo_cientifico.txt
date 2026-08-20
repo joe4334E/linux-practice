@@ -1,0 +1,175 @@
+Título: Efecto del consumo de cafeína en el rendimiento académico
+de estudiantes de ingeniería: un estudio transversal
+
+Autores: Dr. Carlos Méndez, Dra. Laura Vega, Ing. Pedro Ramos
+Universidad Nacional - Departamento de Ingeniería de Sistemas
+Fecha de publicación: Noviembre 2025
+DOI: 10.1234/unl.2025.0847
+
+Resumen:
+Este estudio analizó el consumo de cafeína en 200 estudiantes de
+ingeniería durante el período agosto-octubre 2025. Se evaluó la
+relación entre la ingesta diaria de cafeína (medida en miligramos)
+y el rendimiento académico (medido por el promedio de calificaciones).
+Los resultados muestran una correlación positiva moderada (r=0.42,
+p<0.01) entre consumo moderado de cafeína (200-400 mg/día) y
+mejores calificaciones. Sin embargo, el consumo excesivo (>600 mg/día)
+se asoció con una disminución significativa del rendimiento y aumentos
+en los niveles de ansiedad reportados por los estudiantes.
+
+Palabras clave: cafeína, rendimiento académico, ingeniería, estudiantes,
+estudio transversal, bienestar universitario.
+
+1. Introducción
+
+El consumo de bebidas con cafeína entre estudiantes universitarios
+ha incrementado significativamente en la última década. Según datos
+preliminares de la Organización Mundial de la Salud (2024), el 78%
+de los estudiantes de nivel superior consume al menos una bebida
+cafeinada diariamente. En el contexto de la ingeniería, donde las
+cargas académicas son particularmente intensas, este porcentaje
+puede ser incluso mayor.
+
+La cafeína, un estimulante del sistema nervioso central, actúa
+bloqueando los receptores de adenosina y promoviendo la liberación
+de dopamina y noradrenalina. Estos efectos fisiológicos sugieren
+un potencial beneficio en la concentración y el rendimiento cognitivo.
+
+Sin embargo, la literatura existente presenta resultados contradictorios.
+Mientras algunos estudios reportan mejoras en la memoria a corto plazo
+y la atención sostenida (Smith et al., 2023), otros documentan efectos
+negativos asociados al consumo excesivo, como insomnio, ansiedad y
+disminución de la calidad del sueño (Johnson y Lee, 2024).
+
+El objetivo de este estudio fue evaluar la relación entre el consumo
+de cafeína y el rendimiento académico en una muestra de estudiantes
+de ingeniería de la Universidad Nacional, considerando variables
+confusoras como el sueño, el nivel de actividad física y el estrés
+percibido.
+
+2. Metodología
+
+2.1 Diseño del estudio
+Se utilizó un diseño transversal observacional. Los datos fueron
+recopilados durante el período del 1 de agosto al 31 de octubre
+de 2025.
+
+2.2 Participantes
+La muestra consistió en 200 estudiantes de ingeniería (112 hombres,
+88 mujeres) seleccionados mediante muestreo aleatorio estratificado
+de los programas de Ingeniería de Sistemas, Ingeniería Electrónica
+e Ingeniería Mecánica. Los criterios de inclusión fueron: edad
+entre 18 y 25 años, matrícula activa durante el semestre en curso,
+y consentimiento informado firmado. Fueron excluidos estudiantes
+con condiciones médicas que contraindicaran el consumo de cafeína.
+
+2.3 Instrumentos de medición
+- Cuestionario de consumo de cafeína: Registró el tipo, cantidad
+  y frecuencia de consumo de todas las fuentes de cafeína (café,
+  té, bebidas energéticas, refrescos de cola, suplementos).
+- Escala de calidad de sueño de Pittsburgh (PSQI): Evaluó la
+  calidad del sueño en las dos semanas previas a la encuesta.
+- Cuestionario de actividad física IPAQ: Versión corta, para
+  clasificar a los participantes en categorías de actividad.
+- Índice de ansiedad generalizada (GAD-7): Para evaluar síntomas
+  de ansiedad.
+- Promedio de calificaciones: Obtenido directamente del sistema
+  académico de la universidad.
+
+2.4 Análisis estadístico
+Se utilizaron pruebas de correlación de Pearson, regresión lineal
+múltiple y análisis de varianza (ANOVA) de un factor. El nivel de
+significancia se estableció en α = 0.05. El software utilizado
+fue SPSS versión 28.0 y R versión 4.3.1.
+
+3. Resultados
+
+3.1 Características de la muestra
+La edad promedio de los participantes fue 21.3 ± 1.8 años. El 56%
+eran hombres y el 44% mujeres. El promedio general de calificaciones
+fue 82.4 ± 8.7 sobre 100.
+
+3.2 Consumo de cafeína
+El consumo promedio de cafeína fue 342.5 ± 156.8 mg/día. Se clasificó
+a los participantes en tres grupos:
+- Bajo consumo (<200 mg/día): 34 participantes (17%)
+- Consumo moderado (200-400 mg/día): 108 participantes (54%)
+- Alto consumo (>400 mg/día): 58 participantes (29%)
+
+Las principales fuentes de cafeína fueron: café preparado (42%),
+bebidas energéticas (28%), té (18%) y refrescos de cola (12%).
+
+3.3 Relación entre cafeína y rendimiento
+El análisis de correlación mostró una relación positiva significativa
+entre consumo moderado de cafeína y rendimiento académico (r=0.42,
+p<0.01). Sin embargo, esta relación se invertía en el grupo de alto
+consumo (r=-0.31, p<0.05), sugiriendo una curva en forma de U invertida.
+
+El análisis de regresión lineal múltiple, controlando por horas de
+sueño, actividad física y nivel de estrés, mantuvo la significancia
+del efecto de la cafeína (β=0.28, p<0.01), explicando el 23% de la
+varianza en el rendimiento académico (R² ajustado = 0.23).
+
+3.4 Calidad del sueño
+Los estudiantes con alto consumo de cafeína reportaron peor calidad
+de sueño (PSQI: 8.2 ± 3.1) comparado con el grupo de consumo
+moderado (PSQI: 5.4 ± 2.3) y bajo consumo (PSQI: 4.8 ± 2.0).
+Esta diferencia fue estadísticamente significativa (F=18.7, p<0.001).
+
+3.5 Ansiedad
+El puntaje promedio en la escala GAD-7 fue significativamente mayor
+en el grupo de alto consumo (11.3 ± 4.2) comparado con los otros
+grupos (moderado: 6.8 ± 3.5; bajo: 5.2 ± 2.8; F=24.1, p<0.001).
+
+4. Discusión
+
+Los resultados de este estudio apoyan la hipótesis de una relación
+curvilínea entre consumo de cafeína y rendimiento académico. El
+consumo moderado (200-400 mg/día) se asoció con mejores resultados,
+lo cual es consistente con los hallazgos de Smith et al. (2023) y
+con el mecanismo fisiológico conocido de la cafeína.
+
+Sin embargo, el consumo excesivo mostró efectos negativos, mediados
+parcialmente por la degradación de la calidad del sueño y el aumento
+de la ansiedad. Estos hallazgos son particularmente relevantientes
+para la población estudiantil de ingeniería, donde el consumo alto
+de cafeína es frecuente durante periodos de exámenes y entregas
+de proyectos.
+
+Las limitaciones de este estudio incluyen su diseño transversal, que
+impide establecer causalidad, y la dependencia de datos autorreportados
+para medir el consumo de cafeína. Estudios futuros deberían utilizar
+diseños longitudinales y medidas objetivas de consumo.
+
+5. Conclusiones
+
+1. El consumo moderado de cafeína (200-400 mg/día) se asocia con
+   un mejor rendimiento académico en estudiantes de ingeniería.
+2. El consumo excesivo (>400 mg/día) se asocia con peor rendimiento,
+   menor calidad de sueño y mayores niveles de ansiedad.
+3. Se recomienda promover el consumo responsable de cafeína en el
+   ámbito universitario, especialmente durante periodos de alta carga
+   académica.
+
+Agradecimientos:
+A la Universidad Nacional por el financiamiento del proyecto de
+investigación No. INV-2025-034. A todos los estudiantes que
+participaron voluntariamente en el estudio.
+
+Referencias bibliográficas:
+[1] Smith, A. et al. (2023). Caffeine and cognitive performance:
+    A meta-analysis. Journal of Psychopharmacology, 37(4), 412-428.
+[2] Johnson, R. y Lee, S. (2024). Sleep disruption and caffeine
+    consumption in university students. Sleep Medicine Reviews, 45, 101-115.
+[3] Organización Mundial de la Salud. (2024). Reporte sobre consumo
+    de estimulantes en poblaciones jóvenes. OMS Editorial.
+[4] García, M. y López, P. (2024). Cafétérias universitarias:
+    Un análisis del consumo de bebidas estimulantes. Revista de
+    Salud Pública, 29(2), 89-101.
+[5] Hernández, J. et al. (2025). Physical activity and academic
+    performance: A systematic review. Educational Research Review, 38, 100-118.
+
+Fin del documento
+Archivo generado automáticamente el 15 de noviembre de 2025
+Departamento de Ingeniería de Sistemas - Universidad Nacional
+Clasificación: Documento académico — Uso institucional

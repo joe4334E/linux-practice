@@ -1,0 +1,7 @@
+Referencias APA - Tesis
+Autores consultados:
+1. Russell, S., & Norvig, P. (2021). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.
+2. Luckin, R. (2018). Machine Learning and Human Intelligence: The Future of Education for the 21st Century. UCL Press.
+3. Holmes, W., Bialik, M., & Fadel, C. (2019). Artificial Intelligence in Education: Promises and Implications for Teaching and Learning. Center for Curriculum Redesign.
+4. Zawacki-Richter, O., et al. (2019). Systematic review of research on AI applications in higher education. International Journal of Educational Technology, 16(1), 1-27.
+5. UNESCO. (2021). AI and Education: Guidance for Policy-makers. UNESCO Publishing.

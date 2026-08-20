@@ -1,0 +1,7 @@
+Presupuesto Q1 2025
+====================
+Marketing: $15,000.00
+Tecnologia: $45,000.00
+Operaciones: $30,000.00
+RRHH: $20,000.00
+Total Q1: $110,000.00

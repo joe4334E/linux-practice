@@ -1,0 +1,5 @@
+Modelo de examen final - Sistemas Operativos 2025
+1. Procesos (30 pts): estados, planificación FCFS/SJF/RR
+2. Memoria (30 pts): paginación, substitución de páginas
+3. Archivos (20 pts): estructuras de directorio, permisos
+4. Caso práctico (20 pts): analizar un sistema y proponer mejoras

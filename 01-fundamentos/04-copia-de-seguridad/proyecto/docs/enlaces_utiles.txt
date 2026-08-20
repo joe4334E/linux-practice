@@ -1,0 +1,4 @@
+URLs de referencia:
+https://docs.python.org/3/library/
+https://flask.palletsprojects.com/
+https://www.postgresql.org/docs/

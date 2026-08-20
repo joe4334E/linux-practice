@@ -1,0 +1,51 @@
+ID,Nombre,Empresa,Email,Telefono,Ciudad,Estado,Fecha_registro
+C001,Juan Perez,SoftLine,juan.perez@softline.com,5553489223,Oaxaca,Activo,2025-07-06
+C002,Fernando Castro,CodeHub,fernando.castro@codehub.com,5552004659,Puebla,Activo,2025-03-06
+C003,Roberto Diaz,SoftLine,roberto.diaz@softline.com,5553826174,Ciudad de Mexico,Activo,2025-01-07
+C004,Juan Perez,DataSoft,juan.perez@datasoft.com,5558925372,Oaxaca,Inactivo,2025-06-20
+C005,Ana Martinez,TechCorp,ana.martinez@techcorp.com,5551500164,Cancun,Suspendido,2025-03-06
+C006,Fernando Castro,InfoPro,fernando.castro@infopro.com,5554729109,Puebla,Activo,2025-09-03
+C007,Diego Flores,CloudBase,diego.flores@cloudbase.com,5555132284,Guadalajara,Activo,2025-02-03
+C008,Juan Perez,InfoPro,juan.perez@infopro.com,5552850820,Leon,Activo,2025-01-23
+C009,Laura Sanchez,AppTech,laura.sanchez@apptech.com,5558407422,Puebla,Pendiente,2025-03-28
+C010,Fernando Castro,DataSoft,fernando.castro@datasoft.com,5553436025,Merida,Pendiente,2025-06-02
+C011,Miguel Torres,DataSoft,miguel.torres@datasoft.com,5552335587,Leon,Activo,2025-02-03
+C012,Juan Perez,TechCorp,juan.perez@techcorp.com,5557076460,Leon,Suspendido,2025-01-19
+C013,Juan Perez,InfoPro,juan.perez@infopro.com,5556482002,Leon,Pendiente,2025-06-09
+C014,Fernando Castro,AppTech,fernando.castro@apptech.com,5554852395,Merida,Inactivo,2025-02-05
+C015,Andres Silva,AppTech,andres.silva@apptech.com,5556524345,Ciudad de Mexico,Activo,2025-09-16
+C016,Pedro Rodriguez,TechCorp,pedro.rodriguez@techcorp.com,5556523577,Oaxaca,Inactivo,2025-06-02
+C017,Maria Garcia,TechCorp,maria.garcia@techcorp.com,5555441324,Merida,Activo,2025-07-14
+C018,Pedro Rodriguez,WebDev,pedro.rodriguez@webdev.com,5557433234,Queretaro,Inactivo,2025-08-16
+C019,Sofia Hernandez,WebDev,sofia.hernandez@webdev.com,5551513747,Puebla,Inactivo,2025-05-14
+C020,Isabel Moreno,AppTech,isabel.moreno@apptech.com,5553276054,Merida,Pendiente,2025-10-04
+C021,Laura Sanchez,SoftLine,laura.sanchez@softline.com,5553915219,Guadalajara,Activo,2025-09-12
+C022,Pedro Rodriguez,SoftLine,pedro.rodriguez@softline.com,5556969040,Guadalajara,Inactivo,2025-08-03
+C023,Elena Vargas,InnoLab,elena.vargas@innolab.com,5559930741,Guadalajara,Activo,2025-09-03
+C024,Juan Perez,NetWork,juan.perez@network.com,5555834916,Monterrey,Pendiente,2025-10-18
+C025,Fernando Castro,CloudBase,fernando.castro@cloudbase.com,5558746630,Ciudad de Mexico,Activo,2025-01-18
+C026,Isabel Moreno,InnoLab,isabel.moreno@innolab.com,5556870477,Puebla,Activo,2025-06-03
+C027,Elena Vargas,TechCorp,elena.vargas@techcorp.com,5555688030,Queretaro,Suspendido,2025-02-28
+C028,Juan Perez,SoftLine,juan.perez@softline.com,5553957713,Oaxaca,Pendiente,2025-03-22
+C029,Roberto Diaz,CodeHub,roberto.diaz@codehub.com,5554336550,Oaxaca,Suspendido,2025-03-01
+C030,Pedro Rodriguez,AppTech,pedro.rodriguez@apptech.com,5551461882,Oaxaca,Suspendido,2025-03-05
+C031,Roberto Diaz,CloudBase,roberto.diaz@cloudbase.com,5558722320,Monterrey,Activo,2025-06-28
+C032,Isabel Moreno,NetWork,isabel.moreno@network.com,5555284386,Oaxaca,Inactivo,2025-05-18
+C033,Carmen Ruiz,InfoPro,carmen.ruiz@infopro.com,5553450756,Cancun,Pendiente,2025-09-04
+C034,Pedro Rodriguez,CloudBase,pedro.rodriguez@cloudbase.com,5552210635,Leon,Pendiente,2025-04-07
+C035,Pedro Rodriguez,AppTech,pedro.rodriguez@apptech.com,5554432080,Guadalajara,Pendiente,2025-03-25
+C036,Laura Sanchez,SoftLine,laura.sanchez@softline.com,5556276944,Oaxaca,Suspendido,2025-02-14
+C037,Maria Garcia,InnoLab,maria.garcia@innolab.com,5559822384,Merida,Suspendido,2025-04-04
+C038,Sofia Hernandez,DataSoft,sofia.hernandez@datasoft.com,5552437082,Leon,Suspendido,2025-01-17
+C039,Laura Sanchez,InnoLab,laura.sanchez@innolab.com,5551328514,Ciudad de Mexico,Activo,2025-10-02
+C040,Maria Garcia,NetWork,maria.garcia@network.com,5555355285,Queretaro,Pendiente,2025-02-10
+C041,Diego Flores,TechCorp,diego.flores@techcorp.com,5557640671,Tijuana,Inactivo,2025-11-16
+C042,Isabel Moreno,WebDev,isabel.moreno@webdev.com,5551281559,Monterrey,Activo,2025-02-09
+C043,Laura Sanchez,SoftLine,laura.sanchez@softline.com,5556715661,Ciudad de Mexico,Suspendido,2025-02-16
+C044,Ana Martinez,DataSoft,ana.martinez@datasoft.com,5555078687,Puebla,Inactivo,2025-02-04
+C045,Carlos Lopez,DataSoft,carlos.lopez@datasoft.com,5559065892,Monterrey,Suspendido,2025-11-12
+C046,Ana Martinez,NetWork,ana.martinez@network.com,5557990505,Merida,Pendiente,2025-06-12
+C047,Sofia Hernandez,CodeHub,sofia.hernandez@codehub.com,5556132162,Merida,Inactivo,2025-08-23
+C048,Maria Garcia,SoftLine,maria.garcia@softline.com,5557352964,Queretaro,Suspendido,2025-10-25
+C049,Pedro Rodriguez,AppTech,pedro.rodriguez@apptech.com,5555680686,Queretaro,Inactivo,2025-02-25
+C050,Pedro Rodriguez,TechCorp,pedro.rodriguez@techcorp.com,5555587354,Guadalajara,Pendiente,2025-11-17

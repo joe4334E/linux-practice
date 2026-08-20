@@ -1,0 +1,9 @@
+Borrador - Capítulo 1: Introducción
+1.1 Planteamiento del problema
+El avance de la inteligencia artificial ha generado transformaciones significativas en múltiples sectores. En educación, la incorporación de herramientas basadas en IA plantea tanto oportunidades como desafíos para instituciones de educación superior.
+1.2 Objetivos de la investigación
+- Evaluar el impacto de herramientas de IA en el rendimiento académico
+- Analizar la percepción de docentes y estudiantes sobre el uso de IA
+- Proponer un marco de integración responsable de IA en el aula
+1.3 Justificación
+La urgencia de comprender estos cambios es cada vez mayor dado que las universidades enfrentan la necesidad de adaptar sus planes de estudio.

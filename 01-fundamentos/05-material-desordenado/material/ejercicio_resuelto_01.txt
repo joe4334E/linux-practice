@@ -1,0 +1,5 @@
+Ejercicio: calcular turnaround time
+Dada una tabla de procesos con tiempos de llegada y ejecución, calcular:
+1. El tiempo de finalización de cada proceso
+2. El turnaround time de cada proceso
+3. El turnaround time promedio

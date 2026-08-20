@@ -1,0 +1,9 @@
+Esquema de red del laboratorio de cómputo
+Topología: Estrella
+Router principal: Cisco ISR 4321
+Switches: 3x Cisco Catalyst 2960
+Servidores: 1x DNS, 1x DHCP, 1x LDAP
+Cableado: Cat6 ethernet
+Dirección de red: 192.168.1.0/24
+Gateway: 192.168.1.1
+Rango DHCP: 192.168.1.100-200

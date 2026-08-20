@@ -1,0 +1,161 @@
+=== Registro de Autenticación - Servidor principal ===
+[2025-11-01 08:00:12] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 08:05:33] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 08:10:44] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 08:15:22] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 08:20:11] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 08:25:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 09:00:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 09:05:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 09:10:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 09:15:00] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 09:20:33] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 09:25:44] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 09:30:12] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 09:35:55] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 09:40:08] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 09:45:22] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 10:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 10:05:15] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 10:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 10:15:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 10:20:00] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 10:25:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 10:30:30] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 10:35:45] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 10:40:00] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 10:45:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 10:50:30] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 10:55:45] Login fallido: usuario=pedro IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 11:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 11:05:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 11:10:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 11:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 11:20:00] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 11:25:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 11:30:30] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 11:35:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 11:40:00] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 11:45:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 11:50:30] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 11:55:45] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 12:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 12:05:15] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 12:10:30] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 12:15:45] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 12:20:00] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 12:25:15] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 12:30:30] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 12:35:45] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 12:40:00] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 12:45:15] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 12:50:30] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 12:55:45] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 13:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 13:05:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 13:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 13:15:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 13:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 13:25:15] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 13:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 13:35:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 13:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 13:45:15] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 13:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 13:55:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 14:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 14:05:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 14:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 14:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 14:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 14:25:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 14:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 14:35:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 14:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 14:45:15] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 14:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 14:55:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 15:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 15:05:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 15:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 15:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 15:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 15:25:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 15:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 15:35:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 15:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 15:45:15] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 15:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 15:55:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 16:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 16:05:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 16:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 16:15:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 16:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 16:25:15] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 16:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 16:35:45] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 16:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 16:45:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 16:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 16:55:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 17:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 17:05:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 17:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 17:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 17:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 17:25:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 17:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 17:35:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 17:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 17:45:15] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 17:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 17:55:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 18:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 18:05:15] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 18:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 18:15:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 18:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 18:25:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 18:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 18:35:45] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 18:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 18:45:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 18:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 18:55:45] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 19:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 19:05:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 19:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 19:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 19:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 19:25:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 19:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 19:35:45] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 19:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 19:45:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 19:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 19:55:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 20:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 20:05:15] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 20:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 20:15:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 20:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 20:25:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 20:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 20:35:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 20:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 20:45:15] Login fallido: usuario=admin IP=203.0.113.50 razon=cuenta bloqueada
+[2025-11-01 20:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 20:55:45] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 21:00:00] Login exitoso: usuario=admin IP=192.168.1.100
+[2025-11-01 21:05:15] Login fallido: usuario=juan IP=198.51.100.23 razon=usuario no existe
+[2025-11-01 21:10:30] Login exitoso: usuario=pedro IP=192.168.1.104
+[2025-11-01 21:15:45] Login fallido: usuario=admin IP=203.0.113.50 razon=contraseña incorrecta
+[2025-11-01 21:20:00] Login exitoso: usuario=maria IP=192.168.1.101
+[2025-11-01 21:25:15] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta
+[2025-11-01 21:30:30] Login exitoso: usuario=carlos IP=192.168.1.102
+[2025-11-01 21:35:45] Login fallido: usuario=admin IP=203.0.113.50 razon=intento de fuerza bruta detectado
+[2025-11-01 21:40:00] Login exitoso: usuario=ana IP=192.168.1.103
+[2025-11-01 21:45:15] Login fallido: usuario=root IP=10.0.0.55 razon=contraseña incorrecta
+[2025-11-01 21:50:30] Login exitoso: usuario=laura IP=192.168.1.105
+[2025-11-01 21:55:45] Login fallido: usuario=root IP=45.33.32.156 razon=contraseña incorrecta

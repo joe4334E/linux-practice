@@ -1,0 +1,9 @@
+Configuración de Red del Laboratorio
+Servidor DNS primario: 8.8.8.8
+Servidor DNS secundario: 8.8.4.4
+Puerta de enlace: 192.168.1.1
+Máscara de subred: 255.255.255.0
+Rango de IPs: 192.168.1.100 - 192.168.1.200
+Servidor DHCP: 192.168.1.10
+Protocolo: TCP/IP v4
+Velocidad máxima: 1 Gbps

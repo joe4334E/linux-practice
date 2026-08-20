@@ -1,0 +1,11 @@
+ID,Nombre,Email,Telefono,Estado
+C001,Grupo Tech Mexico,contacto@techmx.com,5551234567,Activo
+C002,Importadora Andina,andina@import.cl,5552345678,Activo
+C003,Solutions SA,solutions@solutions.com,5553456789,Inactivo
+C004,Distribuidora Norte,norte@disnorte.com,5554567890,Activo
+C005,Retail Global,info@retailglobal.com,5555678901,Activo
+C006,Comercial Sur,sur@comsur.com,5556789012,Activo
+C007,Mega Store,mega@megastore.com,5557890123,Inactivo
+C008,Tienda Express,express@tienda.com,5558901234,Activo
+C009,Electro Parts,parts@electro.com,5559012345,Activo
+C010,Suministros Total,total@suministros.com,5550123456,Activo

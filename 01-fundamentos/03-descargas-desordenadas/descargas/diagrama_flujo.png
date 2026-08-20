@@ -1,0 +1,3 @@
+Diagrama de flujo: Proceso de autenticación de usuario
+Inicio → Ingreso de usuario y contraseña → Verificar en base de datos → ¿Credenciales correctas? → Sí: Acceso concedido → Menú principal → Fin
+→ No: Mostrar error → ¿Intentos restantes? → Sí: Volver a ingreso → No: Bloquear cuenta → Fin

@@ -1,0 +1,9 @@
+Cliente: EPSILON
+====================
+ID: CL-4391
+Contacto: contacto_epsilon@ejemplo.com
+Telefono: 5551948462
+Direccion: Calle Principal #14, Colonia Centro
+Estado: Activo
+Saldo: $9321.00
+Notas: Cliente frecuente, preferencia por productos tecnologicos

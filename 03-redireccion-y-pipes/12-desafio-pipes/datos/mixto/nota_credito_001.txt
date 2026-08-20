@@ -1,0 +1,10 @@
+NOTA DE CREDITO #001
+====================
+Fecha: 15/11/2025
+Referencia a factura: #001
+Cliente: Empresa ABC S.A. de C.V.
+
+Motivo: Devolucion parcial - Mouse con defecto de fabrica
+Monto: $15.00
+
+Saldo a favor del cliente: $15.00

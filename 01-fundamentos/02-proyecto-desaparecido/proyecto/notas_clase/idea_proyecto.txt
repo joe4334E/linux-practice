@@ -1,0 +1,9 @@
+Idea del Proyecto - Tesis
+Título provisional: "Inteligencia Artificial y Educación Superior"
+Área de interés: Tecnología educativa
+Preguntas iniciales:
+- ¿Cómo están usando los estudiantes las herramientas de IA?
+- ¿Mejora realmente el aprendizaje o solo las calificaciones?
+- ¿Qué pasará cuando la IA sea más avanzada?
+Referencias iniciales: Russell & Norvig, Luckin, UNESCO (2021)
+Primer paso: Revisar bibliografía existente en la facultad

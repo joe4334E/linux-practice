@@ -1,0 +1,7 @@
+Notas de clase - Sistemas Operativos
+Tema: Gestión de memoria
+- Memoria principal (RAM): almacenamiento temporal de datos activos
+- Memoria virtual: extensión de la RAM usando disco duro
+- Paginación: división de la memoria en páginas de tamaño fijo
+- Segmentación: división en segmentos de tamaño variable
+- Thrashing: cuando el sistema gasta más tiempo intercambiando páginas que ejecutando procesos

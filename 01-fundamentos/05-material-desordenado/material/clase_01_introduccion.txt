@@ -1,0 +1,5 @@
+Contenido de la clase 1: ¿Qué es un SO?
+- Definición de sistema operativo
+- Funciones principales: gestión de recursos, abstracción de hardware
+- Ejemplos: Windows, Linux, macOS
+- Relación entre kernel y usuario

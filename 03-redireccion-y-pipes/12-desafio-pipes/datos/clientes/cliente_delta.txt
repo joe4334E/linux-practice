@@ -1,0 +1,9 @@
+Cliente: DELTA
+====================
+ID: CL-5696
+Contacto: contacto_delta@ejemplo.com
+Telefono: 5554512958
+Direccion: Calle Principal #99, Colonia Centro
+Estado: Activo
+Saldo: $1686.00
+Notas: Cliente frecuente, preferencia por productos tecnologicos

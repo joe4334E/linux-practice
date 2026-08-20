@@ -1,0 +1,18 @@
+Inventario Actual - Noviembre 2025
+==================================
+Código  | Producto          | Stock | Precio
+--------|-------------------|-------|--------
+LAP001  | Laptop Pro 15"    | 12    | 1200.00
+MOU001  | Mouse Inalámbrico | 45    | 15.00
+TEC001  | Teclado Mecánico  | 30    | 45.00
+MON001  | Monitor 24"       | 8     | 350.00
+CAB001  | Cable HDMI 2m     | 100   | 8.00
+IMP001  | Impresora Laser   | 5     | 280.00
+USB001  | USB 64GB          | 60    | 12.00
+WBC001  | Webcam HD         | 20    | 65.00
+SPL001  | Parlantes USB     | 15    | 55.00
+TAB001  | Tablet 10"        | 7     | 450.00
+FND001  | Funda Laptop 15"  | 25    | 25.00
+HDD001  | Disco Duro 1TB    | 10    | 85.00
+CAB002  | Cable USB-C       | 50    | 5.00
+AUR001  | Auriculares BT    | 18    | 35.00
